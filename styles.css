@@ -1,0 +1,109 @@
+/* ----- GOOGLE FONT ----- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ----- GLOBAL ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe5e5, #fff);
+    color: #333;
+}
+
+/* ----- HEADER ----- */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo h1 {
+    font-size: 32px;
+    color: #e63946;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #444;
+}
+
+/* ----- CARD ----- */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e63946;
+}
+
+/* ----- FORM ----- */
+.form input,
+.form select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.form input:focus,
+.form select:focus {
+    border-color: #e63946;
+    outline: none;
+    box-shadow: 0 0 6px rgba(230,57,70,0.3);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    background: #e63946;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+}
